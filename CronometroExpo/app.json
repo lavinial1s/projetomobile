@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Meu Cronometro",
+    "slug": "meu-cronometro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F4F4F4"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
